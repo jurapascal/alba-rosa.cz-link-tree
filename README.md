@@ -23,4 +23,6 @@ Jednoduché „link-in-bio" stránky — každá osoba má vlastní podstránku 
 
 ## Nasazení
 
+Nasazuje se **automaticky přes GitHub Actions** (workflow `Deploy`) po každém pushi do `main`. Nahrávají se jen změněné soubory přes vlastní FTP účet `w237642_ghlinktree`, který vidí jen složku `/link-tree/`; výsledek přijde na Discord. Co se nenahrává a co je jen na serveru, je v `.github/deploy.json`.
+
 FTP na Wedos, podsložka `/link-tree/` domény alba-rosa.cz.
