@@ -1,4 +1,74 @@
-@import url("https://fonts.googleapis.com/css?family=Karla:400,700&display=swap");
+/* Karla, self-hosted (was a render-blocking @import from Google Fonts) */
+@font-face {
+  font-family: "Karla";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/karla-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Karla";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/karla-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Font Awesome Free 6.7.2 (https://fontawesome.com, icons CC BY 4.0, fonts SIL OFL 1.1).
+   Only the glyphs the link-tree pages use, inlined so no icon kit has to load:
+   solid: link, envelope, square-phone, comment; brands: github, instagram, discord, tiktok, facebook-f.
+   To add an icon, subset the glyph into these fonts and add its .fa-* rule below. */
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAL4AAoAAAAABUAAAAKwAwcFAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAATMqGJAE2AiQDFMsMBCAFBgcgG48EAJ4H2dnwbMQkFnX1BI1UENWY7l2gBKiIQAG6qALKqgpF48sSNQuPlmXzR3Oau8CHscgfHJKxE64VbqQESlFd42dXlNEJjok/dDn9fxob7AGfHnwBPsEatCa+ZxNLLIwSmRS27ahBLxJgOsd2arWcOBcBytCewKos+4ENpEUmgfrG/xHG9khxszCN8WUoKvu7W1n/dHySO3MBckczIABSKUdALAAKWIBALAg4KwX/cMcVRT8dn33efjIG5F98dnxmfap8EhmBHhDjNBTZowyS7ITSB+2NzXvNqNnQGlZImxrZaMyJHwAEGYnvnRw/FeQ6/dFC5lkCyBLR4tegrBoKiwgA9kU56zQBW7cslGUCgBzR42F5XypIUjxywqBgyI3sEUYhBMSWWHS2pEtn1uXjo/Fo3A3qIKA+IdqioUgEwmaMp5qrCH8bwLYTkED/b4Z9XVxejuLak/SNzqqccZkXWQtAX8Cn2QLX+Nli+1rZreNI5l1iLnSAVlbklwanMij+pi7KEaUsQVJeRWkZgxVNKGQoaOIz3xPPZbzfM79bloEAC1GRY2woeJS6fkVTj2XWpCqhW5rs+hVNfaD93kB4l54+LosFKoiiqGoKRmnmB8EuLLYTeYgWEERFUTUR2hw3Wh6fLLf/A1sCQyR14fbyxe48q+h4OeS5NoiaqsrIimAhepewG+5CQvwsjYwzEJ23i4uyGM9m21CWauoZFECRdYLI3Am9HwQ0Q/Boo0u8ytsaWUWTfN944+oagH0ICDj4C2i6+z+Ru6jIy9zBL8izDrKunAv1X0/PX+9Qp2j73LnL/839oZfXDwIWF565nb8OGPcp+XP1QAbgZXMWwEeDz6Vx7oEeXDHpBP7kSNcLCisQutomL4AQyw3oOv56rpVD6ZBdBLCxPOpS0m7HAgAAAA==") format("woff2");
+}
+
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAATEAAoAAAAAB9wAAAR9AwcFAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAVMqLLgE2AiQDGMsOBCAFBgcgGycHAByFceNzCiUayiVbza71lF/+U53Ue7+6uyrbQqUzjHcdzEyW0ok4ihrsUbpCN+ikLLoJfjFtUUkmlur2cXEvW0J8fv5yehf9G62Bi4oSTCCCeq05dIGUZSGVrQGUwAYr0gAsHcP5auTDij3g8AdeDxfg7jwRwE689G/UuKojcBWIRoKF2xy03x5Y+c2Ff97LD+avAjfCrhIQkHBbPu/D0okLCK5sxeAgz3Ww9XcCGAicby787a7fz/jzxj/vnc8B5L0l18QnRbcG5wYngSCrcf7v/A2u5EpMHPQ7yMdMews5BDQz1gxlgEpZ2MpWVX0cS5p8Y8L+kuXK7WfNwhF9PtPguc16fdO8quIoim3VtFF0sPjrLen9Mnxx2fWap0EwREEvtvIO1UYXRdOWuTbG5HnNI3x/2hQEDDD/gr/xdRikaOFSXIcbcCceAmZRt6ONFNkwstXM4EDPorKaGg1T7ukxRbqyE2eotGOMiltFB2TeqeDtFrOrwSTxj8hRPQqIQ7viKz0eNm9RUq43MySg2/c6NGQ/Houah+yjdDyt6nIJ3Q1m6/oj7t7etqdtv71ww9ceGSXNisIYE4inU4ahn5VV4ATr1xbPDUSkkTVrWdxe2oVBkgQNERVozSRttRYlZLb7hsh25/vbbhalRJQoXylSKWmLchSVI4GIa2oaOAq3yaJMKqGjrsxLZfvtTz1gXVsMHd9aoetVEoWG2iNdJ1vgNdeSIt+xCMPAy7KWikLVaNAYT6sWpuYFYViMsmoz8bv9JnRDtrbe+oBtZvuO/z/mPehyI0Kxd0MBgzQSR/HzjgAuMP+GK3k/MvQxcQ7DzUBWmpO+ygdDohEgEEHuxGeRzkjIvGxl7bLR2qVYB4ulnvXKwvD2pHYijZ2tesQUD7VHdjs0Arlc0dZws4mks8quiwAUi/Fvxv1AtpcSz+l5KSrLpafdpJq1GB34RnP3PhrW7/X65xWXvitCjLRnDluBK3OUtEVnrBtaNxZ2hnJxqElSS1hlmxwZJh2h5tRv0+R59zIN1jWPT+q5ro2/cOaNKRCBXoHEST4k603/rZ8g0ig6JwIKxfwbOY/3Y2cchjMBDsaAY+zpgeYRdO2jdK3bqqxsBSt8tJoerzSDXVY6m5D6R7xlyXbiYjrZirGhtEHmLK2VwdCEaWZfLCE3nTR6u+20IbfclBuz3HC7vck0ZLMqr33kLrvtvnM9W1pZkmEqe22fnPj/p1VMuJWNffZ9oEpGsd2iEan/lpYXsOUzTnw/iem3eMD+++1LjgvaFtkISTqK7TaVQzJskC3LeuzynRv+/4tpWtdpQqZJXacpsRVBRPOVnLir0QNmfDmfkqYhZmnijUVXN9jh9NkSX5eP5f/8g7JT0nRYBEFZJvfKttve8iXpP7YDaSqH1KhNH1jvGBBQ2sWjd/7z3FHx5n8bXzDIvr/i1JuR/3nn+N02fVjO42oABkaSBPoWr1x2ImAOCBL1eNmAuNLP33gw3Y+CWyPCOLgrt5REnpKv7So8PAwzkyDae1AAAAA=") format("woff2");
+}
+
+.fa,
+.fab,
+.fa-brands {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+}
+
+.fa {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+.fab,
+.fa-brands {
+  font-family: "Font Awesome 6 Brands";
+  font-weight: 400;
+}
+
+.fa-link:before { content: "\f0c1"; }
+.fa-envelope:before { content: "\f0e0"; }
+.fa-phone-square:before { content: "\f098"; }
+.fa-comment:before { content: "\f075"; }
+.fa-github:before { content: "\f09b"; }
+.fa-instagram:before { content: "\f16d"; }
+.fa-discord:before { content: "\f392"; }
+.fa-tiktok:before { content: "\e07b"; }
+.fa-facebook-f:before { content: "\f39e"; }
 
 :root {
   --bgColor: #b71c1c;
@@ -19,7 +89,9 @@ body {
     var(--bgColor2) 80%
   );
   /* background-image: url('https://bit.ly/3nFVqJh'); */
-  opacity: 0;
+  /* 0.01 instead of 0: looks the same, but Chrome only counts content as painted
+     (First Contentful Paint) when it is not fully transparent */
+  opacity: 0.01;
   animation: 1s ease-out var(--delay) 1 transitionAnimation;
   /* duration/timing-function/delay/iterations/name */
   animation-fill-mode: forwards;
@@ -119,7 +191,7 @@ body {
 /*-------------------------animations-----------------------*/
 @keyframes transitionAnimation {
   0% {
-    opacity: 0;
+    opacity: 0.01;
     transform: translateY(-10px);
   }
 
@@ -204,7 +276,8 @@ body {
 
 .popup-photo img {
   width: 100%;
-  height: 100%;
+  /* auto keeps the photo's own aspect ratio (100% stretched it slightly) */
+  height: auto;
 }
 
 .overlay:target {

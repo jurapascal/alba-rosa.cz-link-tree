@@ -1,26 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aba-rosa.cz | pascal.jura | Link-tree</title>
+    <meta name="description" content="Odkazy na pascal.jura: webová stránka, GitHub, Instagram, Discord, e-mail, telefon a SMS na jednom místě." />
     <!-- Favicon -->
-    <link
-      rel="icon"
-      href="https://avatars.githubusercontent.com/u/104727003"
-      type="image/x-icon"
-    />
-    <!-- Font Awesome icons -->
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-    />
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/104727003?s=64" type="image/png" />
     <!-- Core theme CSS -->
-    <link rel="stylesheet" href="style.css" />
-    <script
-      src="https://kit.fontawesome.com/865012b7e6.js"
-      crossorigin="anonymous"
-    ></script>
+    <link rel="preload" href="../assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/karla-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="pfp-192.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
 
   <body>
@@ -32,11 +23,9 @@
     </section>
     <!-- End of Parallax Pixel Background Animation -->
 
+    <main>
     <a id="profilePicture" href="#popup">
-      <img
-        src="https://avatars.githubusercontent.com/u/104727003"
-        alt="Profile Picture"
-      />
+      <img src="pfp-192.webp" alt="Profilová fotka" width="96" height="96" fetchpriority="high" />
     </a>
 
     <div class="overlay" id="popup">
@@ -46,17 +35,14 @@
             href="https://avatars.githubusercontent.com/u/104727003"
             target="_blank"
           >
-            <img
-              src="https://avatars.githubusercontent.com/u/104727003"
-              alt="Profile Picture"
-            />
+            <img src="pfp.webp" alt="Profilová fotka ve větší velikosti" width="400" height="400" loading="lazy" decoding="async" />
           </a>
         </div>
         <div class="popup-quote">
           ◾ 17 y.o. <br />
           ◾ HTML, CSS, PHP, JS, SQL
         </div>
-        <a class="popup-close" onclick="history.back()">&times;</a>
+        <a class="popup-close" href="#" aria-label="Zavřít" onclick="history.back(); return false;">&times;</a>
       </div>
     </div>
 
@@ -95,12 +81,7 @@
     </div>
 
     <div id="hashtag">Ones and zeros 1 & 0</div>
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-EFPEG1VD81"
-    ></script>
-    ;
-    <script src="../assets/js/script.js"></script>
-    ;
+    </main>
+    <script src="../assets/js/script.js?v=2" defer></script>
   </body>
 </html>

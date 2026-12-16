@@ -1,22 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aba-rosa.cz | danys_smekalov | Link-tree</title>
+    <meta name="description" content="Odkazy na danys_smekalov: Instagram a TikTok na jednom místě." />
     <!-- Favicon -->
     <link rel="icon" href="pfp.jpg" type="image/x-icon" />
-    <!-- Font Awesome icons -->
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-    />
     <!-- Core theme CSS -->
-    <link rel="stylesheet" href="style.css" />
-    <script
-      src="https://kit.fontawesome.com/865012b7e6.js"
-      crossorigin="anonymous"
-    ></script>
+    <link rel="preload" href="../assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/karla-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="pfp-192.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
 
   <body>
@@ -28,15 +23,16 @@
     </section>
     <!-- End of Parallax Pixel Background Animation -->
 
+    <main>
     <a id="profilePicture" href="#popup">
-      <img src="pfp.jpg" alt="Profile Picture" />
+      <img src="pfp-192.webp" alt="Profilová fotka" width="96" height="96" fetchpriority="high" />
     </a>
 
     <div class="overlay" id="popup">
       <div class="popup">
         <div class="popup-photo">
           <a href="pfp.jpg" target="_blank">
-            <img src="pfp.jpg" alt="Profile Picture" />
+            <img src="pfp.webp" alt="Profilová fotka ve větší velikosti" width="400" height="400" loading="lazy" decoding="async" />
           </a>
         </div>
         <div class="popup-quote">
@@ -44,7 +40,7 @@
           Lil Peep <br />
           techno, uptempo, rave <br />
         </div>
-        <a class="popup-close" onclick="history.back()">&times;</a>
+        <a class="popup-close" href="#" aria-label="Zavřít" onclick="history.back(); return false;">&times;</a>
       </div>
     </div>
 
@@ -66,12 +62,7 @@
         <i class="fa-brands fa-tiktok">&nbsp;</i>TikTok
       </a>
     </div>
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-EFPEG1VD81"
-    ></script>
-    ;
-    <script src="../assets/js/script.js"></script>
-    ;
+    </main>
+    <script src="../assets/js/script.js?v=2" defer></script>
   </body>
 </html>
